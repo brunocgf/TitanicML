@@ -1,0 +1,1 @@
+This repo contains the models I developed for the Titanic ML and Spaceship Titanic Kaggle Competitions
